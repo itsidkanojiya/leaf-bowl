@@ -1,0 +1,4 @@
+/* App-level styles - minimal, most in index.css */
+main {
+  min-height: 50vh;
+}

@@ -1,0 +1,98 @@
+.footer {
+  background: var(--color-gray-dark);
+  color: var(--color-white);
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-10) var(--space-6);
+}
+
+.footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-white);
+  font-weight: var(--font-bold);
+  font-size: var(--text-h4);
+  text-decoration: none;
+  margin-bottom: var(--space-2);
+}
+.footer__logo:hover {
+  color: var(--color-accent-light);
+}
+
+.footer__tagline {
+  font-size: var(--text-body);
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 var(--space-1);
+}
+
+.footer__location {
+  font-size: var(--text-body-small);
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.footer__heading {
+  font-size: var(--text-body);
+  font-weight: var(--font-semibold);
+  color: var(--color-white);
+  margin: 0 0 var(--space-4);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.footer__list li {
+  margin-bottom: var(--space-2);
+}
+.footer__list a {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: var(--text-body);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  transition: color 0.2s ease;
+}
+.footer__list a:hover {
+  color: var(--color-white);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: var(--space-4) var(--space-6);
+}
+
+.footer__bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.footer__fssai,
+.footer__love {
+  font-size: var(--text-body-small);
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    padding: var(--space-7) var(--space-4);
+  }
+  .footer__bottom-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
